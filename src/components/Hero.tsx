@@ -68,7 +68,7 @@ export default function Hero() {
           transition={{ duration: dur, delay: 0.6, ease }}
           className="font-mono text-grey text-sm tracking-wider mb-2 leading-relaxed"
         >
-          Ingeniero en Diseño de Producto
+          Diseño + IA aplicada a contenido y procesos
         </motion.p>
 
         {/* Co-Director… — fadeUp */}
@@ -78,7 +78,7 @@ export default function Hero() {
           transition={{ duration: dur, delay: 0.7, ease }}
           className="font-mono text-slash text-xs tracking-widest mb-10"
         >
-          Co-Director Dynasty Studio &nbsp;·&nbsp; Bash Design &nbsp;·&nbsp; Medellín
+          Ingeniero en Diseño de Producto &nbsp;·&nbsp; Medellín
         </motion.p>
 
         {/* Botones — fadeUp */}

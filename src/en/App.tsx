@@ -2,6 +2,7 @@ import Cursor from '../components/Cursor';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import SobreMi from './components/SobreMi';
+import IA from './components/IA';
 import Skills from './components/Skills';
 import ProyectosDiseno from './components/ProyectosDiseno';
 import EdicionVideo from './components/EdicionVideo';
@@ -17,6 +18,7 @@ export default function AppEn() {
       <main>
         <Hero />
         <SobreMi />
+        <IA />
         <Skills />
         <ProyectosDiseno />
         <EdicionVideo />

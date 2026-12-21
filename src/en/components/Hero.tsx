@@ -63,7 +63,7 @@ export default function Hero() {
           transition={{ duration: dur, delay: 0.6, ease }}
           className="font-mono text-grey text-sm tracking-wider mb-2 leading-relaxed"
         >
-          Product Design Engineer
+          Design + AI for content and processes
         </motion.p>
 
         <motion.p
@@ -72,7 +72,7 @@ export default function Hero() {
           transition={{ duration: dur, delay: 0.7, ease }}
           className="font-mono text-slash text-xs tracking-widest mb-10"
         >
-          Co-Director Dynasty Studio &nbsp;·&nbsp; Bash Design &nbsp;·&nbsp; Medellín
+          Product Design Engineer &nbsp;·&nbsp; Medellín
         </motion.p>
 
         <motion.div

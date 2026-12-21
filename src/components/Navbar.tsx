@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 const links = [
   { href: '#sobre-mi', label: 'Sobre mí' },
+  { href: '#ia', label: 'IA' },
   { href: '#proyectos', label: 'Proyectos' },
   { href: '#video', label: 'Video' },
   { href: '#dynasty', label: 'Dynasty' },

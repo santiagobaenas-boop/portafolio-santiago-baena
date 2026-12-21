@@ -26,7 +26,7 @@ export default function DynastyStudio() {
                 transition={{ ...reveal.transition, delay: 0.1 }}
                 className="font-mono text-[0.6rem] tracking-widest uppercase text-text bg-accent/10 border border-accent/30 px-2 py-1"
               >
-                Empresa Activa
+                2022 – 2026
               </motion.span>
             </div>
 
@@ -45,14 +45,14 @@ export default function DynastyStudio() {
               transition={{ ...reveal.transition, delay: 0.15 }}
               className="font-mono text-grey text-sm leading-relaxed mb-5"
             >
-              Dynasty Studio es un estudio de animación 3D y VFX con sede en Medellín, Colombia. Co-fundado en 2022, hoy somos referentes en producción de contenido visual de alta calidad para marcas nacionales e internacionales.
+              Dynasty Studio es un estudio de animación 3D y VFX con sede en Medellín, Colombia. Lo co-fundé en 2022 y produjimos contenido visual de alta calidad para marcas nacionales e internacionales.
             </motion.p>
             <motion.p
               {...reveal}
               transition={{ ...reveal.transition, delay: 0.2 }}
               className="font-mono text-grey text-sm leading-relaxed mb-10"
             >
-              Como co-director, lidero el área comercial, creativa y administrativa, coordinando proyectos de animación 3D, renders, VFX y diseño de stands para marcas de consumo masivo, automotriz y salud.
+              Como co-director, lideré el área comercial, creativa y administrativa, y coordiné proyectos de animación 3D, renders, VFX y diseño de stands para marcas de consumo masivo, automotriz y salud.
             </motion.p>
 
             <motion.div

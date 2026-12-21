@@ -11,6 +11,7 @@ const pillars = [
   { titulo: 'Product Design', desc: 'Full process from research to final deliverables with industrial vision.' },
   { titulo: 'Branding & Graphic', desc: 'Visual identities with aesthetic judgment and communication strategy.' },
   { titulo: 'Creative Direction', desc: 'Leadership of 3D audiovisual projects and brand campaigns for major clients.' },
+  { titulo: 'AI & Automation', desc: 'Systems that produce content and remove manual work: automated editing, agents and AI workflows.' },
 ];
 
 const reveal = {
@@ -35,8 +36,8 @@ export default function SobreMi() {
               className="font-syne font-bold text-text leading-tight mb-8"
               style={{ fontSize: 'clamp(2rem, 4vw, 3rem)' }}
             >
-              Design that connects<br />
-              <span className="text-grey">form and function.</span>
+              Design, content<br />
+              <span className="text-grey">and applied AI.</span>
             </motion.h2>
 
             <motion.p
@@ -44,14 +45,14 @@ export default function SobreMi() {
               transition={{ ...reveal.transition, delay: 0.15 }}
               className="font-mono text-grey text-sm leading-relaxed mb-6"
             >
-              I am a Product Design Engineer from Universidad EAFIT (2024) and co-founder of Dynasty Studio, a 3D animation studio based in Medellín. I lead the commercial, creative, and administrative areas of the studio.
+              I am a Product Design Engineer from Universidad EAFIT (2024). I am part of the team behind FEELING, a Spring Living Medellín project, where I create content for foreign buyers and build AI systems to produce it, and part of the Imaggia Studio team.
             </motion.p>
             <motion.p
               {...reveal}
               transition={{ ...reveal.transition, delay: 0.2 }}
               className="font-mono text-grey text-sm leading-relaxed mb-12"
             >
-              My practice combines the rigor of industrial design with the visual sensibility of branding. I worked as a freelancer from 2020–2022 for entrepreneurs and SMEs, and today I produce content for brands such as Postobón, Yamaha, and Bajaj from Dynasty Studio.
+              I co-founded Dynasty Studio, a 3D animation studio, where I led the commercial, creative and administrative areas and produced content for brands such as Postobón, Yamaha and Bajaj. I combine the rigor of product design with audiovisual production and AI automation.
             </motion.p>
 
             <div className="space-y-6">

@@ -11,6 +11,7 @@ const pillars = [
   { titulo: 'Diseño de Producto', desc: 'Proceso completo desde investigación hasta entregables finales con visión industrial.' },
   { titulo: 'Branding & Gráfico', desc: 'Identidades visuales con criterio estético y estrategia de comunicación.' },
   { titulo: 'Dirección Creativa', desc: 'Liderazgo de proyectos audiovisuales 3D y campañas de marca para grandes clientes.' },
+  { titulo: 'IA y Automatización', desc: 'Sistemas que producen contenido y quitan trabajo manual: edición automática, agentes y flujos con IA.' },
 ];
 
 const reveal = {
@@ -35,8 +36,8 @@ export default function SobreMi() {
               className="font-syne font-bold text-text leading-tight mb-8"
               style={{ fontSize: 'clamp(2rem, 4vw, 3rem)' }}
             >
-              Diseño que conecta<br />
-              <span className="text-grey">forma y función.</span>
+              Diseño, contenido<br />
+              <span className="text-grey">e IA aplicada.</span>
             </motion.h2>
 
             <motion.p
@@ -44,14 +45,14 @@ export default function SobreMi() {
               transition={{ ...reveal.transition, delay: 0.15 }}
               className="font-mono text-grey text-sm leading-relaxed mb-6"
             >
-              Soy Ingeniero en Diseño de Producto de la Universidad EAFIT (2024) y co-fundador de Dynasty Studio, estudio de animación 3D con sede en Medellín. Dirijo el área comercial, creativa y administrativa del estudio.
+              Soy Ingeniero en Diseño de Producto de la Universidad EAFIT (2024). Hoy hago parte del equipo de FEELING, proyecto de Spring Living Medellín, donde creo el contenido para compradores extranjeros y diseño sistemas con IA para producirlo, y del equipo de Imaggia Studio.
             </motion.p>
             <motion.p
               {...reveal}
               transition={{ ...reveal.transition, delay: 0.2 }}
               className="font-mono text-grey text-sm leading-relaxed mb-12"
             >
-              Mi práctica combina el rigor del diseño industrial con la sensibilidad visual del branding. Trabajé como freelance 2020–2022 para emprendedores y PYMES, y hoy produzco contenido para marcas como Postobón, Yamaha y Bajaj desde Dynasty Studio.
+              Fui co-fundador de Dynasty Studio, estudio de animación 3D, donde dirigí el área comercial, creativa y administrativa y produje contenido para marcas como Postobón, Yamaha y Bajaj. Combino el rigor del diseño de producto con la producción audiovisual y la automatización con IA.
             </motion.p>
 
             <div className="space-y-6">
